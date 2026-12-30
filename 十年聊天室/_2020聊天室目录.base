@@ -1,0 +1,251 @@
+filters:
+  and:
+    - file.path.contains("十年聊天室/单集版/2020年/")
+properties:
+  file.name:
+    displayName: 标题
+  date:
+    displayName: 日期
+  number:
+    displayName: 编号
+  favorite:
+    displayName: 精选
+  筑基:
+    displayName: 筑基
+views:
+  - type: table
+    name: 2020聊天室目录
+    order:
+      - file.name
+      - date
+      - number
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+    columnSize:
+      file.name: 431
+  - type: list
+    name: 速览
+    order:
+      - file.name
+      - date
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2020年01月
+    filters:
+      and:
+        - date >= date("2020-01-01")
+        - date < date("2020-02-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2020年02月
+    filters:
+      and:
+        - date >= date("2020-02-01")
+        - date < date("2020-03-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2020年03月
+    filters:
+      and:
+        - date >= date("2020-03-01")
+        - date < date("2020-04-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2020年04月
+    filters:
+      and:
+        - date >= date("2020-04-01")
+        - date < date("2020-05-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2020年05月
+    filters:
+      and:
+        - date >= date("2020-05-01")
+        - date < date("2020-06-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2020年06月
+    filters:
+      and:
+        - date >= date("2020-06-01")
+        - date < date("2020-07-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2020年07月
+    filters:
+      and:
+        - date >= date("2020-07-01")
+        - date < date("2020-08-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2020年08月
+    filters:
+      and:
+        - date >= date("2020-08-01")
+        - date < date("2020-09-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2020年09月
+    filters:
+      and:
+        - date >= date("2020-09-01")
+        - date < date("2020-10-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2020年10月
+    filters:
+      and:
+        - date >= date("2020-10-01")
+        - date < date("2020-11-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2020年11月
+    filters:
+      and:
+        - date >= date("2020-11-01")
+        - date < date("2020-12-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2020年12月
+    filters:
+      and:
+        - date >= date("2020-12-01")
+        - date < date("2021-01-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC

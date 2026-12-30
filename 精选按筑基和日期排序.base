@@ -1,0 +1,28 @@
+filters:
+  and:
+    - file.path.startsWith("02_笔记区/修行与灵性/宁师开示/")
+    - file.ext == "md"
+    - favorite == true
+properties:
+  file.name:
+    displayName: 名称
+  date:
+    displayName: date
+  number:
+    displayName: number
+  筑基:
+    displayName: 筑基
+views:
+  - type: table
+    name: 视图
+    groupBy:
+      property: 筑基
+      direction: ASC
+    sort:
+      - property: date
+        direction: ASC
+    order:
+      - date
+      - number
+      - file.name
+      - 筑基

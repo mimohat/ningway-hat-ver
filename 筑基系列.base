@@ -1,0 +1,74 @@
+filters:
+  and:
+    - file.path.startsWith("02_笔记区/修行与灵性/宁师开示/")
+    - file.ext == "md"
+    - "!筑基.isEmpty()"
+properties:
+  file.name:
+    displayName: 标题
+  date:
+    displayName: 日期
+  number:
+    displayName: 编号
+  筑基:
+    displayName: 筑基
+views:
+  - type: table
+    name: table_grouped
+    groupBy:
+      property: 筑基
+      direction: ASC
+    order:
+      - file.name
+      - number
+      - date
+    columnSize:
+      file.name: 405
+  - type: table
+    name: 1-83日
+    filters:
+      and:
+        - 筑基.filter(number(value.split("-")[0]) >= 1 && number(value.split("-")[0]) <= 83).length > 0
+    groupBy:
+      property: 筑基
+      direction: ASC
+    order:
+      - file.name
+      - number
+      - date
+  - type: table
+    name: 84-162日
+    filters:
+      and:
+        - 筑基.filter(number(value.split("-")[0]) >= 84 && number(value.split("-")[0]) <= 162).length > 0
+    groupBy:
+      property: 筑基
+      direction: ASC
+    order:
+      - file.name
+      - number
+      - date
+  - type: table
+    name: 163-219日
+    filters:
+      and:
+        - 筑基.filter(number(value.split("-")[0]) >= 163 && number(value.split("-")[0]) <= 219).length > 0
+    groupBy:
+      property: 筑基
+      direction: ASC
+    order:
+      - file.name
+      - number
+      - date
+  - type: table
+    name: 220-249日
+    filters:
+      and:
+        - 筑基.filter(number(value.split("-")[0]) >= 220 && number(value.split("-")[0]) <= 249).length > 0
+    groupBy:
+      property: 筑基
+      direction: ASC
+    order:
+      - file.name
+      - number
+      - date

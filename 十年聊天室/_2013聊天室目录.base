@@ -1,0 +1,251 @@
+filters:
+  and:
+    - file.path.contains("十年聊天室/单集版/2013年/")
+properties:
+  file.name:
+    displayName: 标题
+  date:
+    displayName: 日期
+  number:
+    displayName: 编号
+  favorite:
+    displayName: 精选
+  筑基:
+    displayName: 筑基
+views:
+  - type: table
+    name: 2013聊天室目录
+    order:
+      - file.name
+      - date
+      - number
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+    columnSize:
+      file.name: 421
+  - type: list
+    name: 速览
+    order:
+      - file.name
+      - date
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2013年01月
+    filters:
+      and:
+        - date >= date("2013-01-01")
+        - date < date("2013-02-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2013年02月
+    filters:
+      and:
+        - date >= date("2013-02-01")
+        - date < date("2013-03-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2013年03月
+    filters:
+      and:
+        - date >= date("2013-03-01")
+        - date < date("2013-04-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2013年04月
+    filters:
+      and:
+        - date >= date("2013-04-01")
+        - date < date("2013-05-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2013年05月
+    filters:
+      and:
+        - date >= date("2013-05-01")
+        - date < date("2013-06-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2013年06月
+    filters:
+      and:
+        - date >= date("2013-06-01")
+        - date < date("2013-07-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2013年07月
+    filters:
+      and:
+        - date >= date("2013-07-01")
+        - date < date("2013-08-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2013年08月
+    filters:
+      and:
+        - date >= date("2013-08-01")
+        - date < date("2013-09-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2013年09月
+    filters:
+      and:
+        - date >= date("2013-09-01")
+        - date < date("2013-10-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2013年10月
+    filters:
+      and:
+        - date >= date("2013-10-01")
+        - date < date("2013-11-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2013年11月
+    filters:
+      and:
+        - date >= date("2013-11-01")
+        - date < date("2013-12-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2013年12月
+    filters:
+      and:
+        - date >= date("2013-12-01")
+        - date < date("2014-01-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC

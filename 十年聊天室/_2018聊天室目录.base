@@ -1,0 +1,254 @@
+filters:
+  and:
+    - file.path.contains("十年聊天室/单集版/2018年/")
+properties:
+  file.name:
+    displayName: 标题
+  date:
+    displayName: 日期
+  number:
+    displayName: 编号
+  favorite:
+    displayName: 精选
+  筑基:
+    displayName: 筑基
+views:
+  - type: table
+    name: 2018聊天室目录
+    filters:
+      and:
+        - date > "2018-06-30"
+    order:
+      - file.name
+      - date
+      - number
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+    columnSize:
+      file.name: 420
+  - type: list
+    name: 速览
+    order:
+      - file.name
+      - date
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2018年01月
+    filters:
+      and:
+        - date >= date("2018-01-01")
+        - date < date("2018-02-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2018年02月
+    filters:
+      and:
+        - date >= date("2018-02-01")
+        - date < date("2018-03-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2018年03月
+    filters:
+      and:
+        - date >= date("2018-03-01")
+        - date < date("2018-04-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2018年04月
+    filters:
+      and:
+        - date >= date("2018-04-01")
+        - date < date("2018-05-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2018年05月
+    filters:
+      and:
+        - date >= date("2018-05-01")
+        - date < date("2018-06-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2018年06月
+    filters:
+      and:
+        - date >= date("2018-06-01")
+        - date < date("2018-07-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2018年07月
+    filters:
+      and:
+        - date >= date("2018-07-01")
+        - date < date("2018-08-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2018年08月
+    filters:
+      and:
+        - date >= date("2018-08-01")
+        - date < date("2018-09-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2018年09月
+    filters:
+      and:
+        - date >= date("2018-09-01")
+        - date < date("2018-10-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2018年10月
+    filters:
+      and:
+        - date >= date("2018-10-01")
+        - date < date("2018-11-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2018年11月
+    filters:
+      and:
+        - date >= date("2018-11-01")
+        - date < date("2018-12-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: 2018年12月
+    filters:
+      and:
+        - date >= date("2018-12-01")
+        - date < date("2019-01-01")
+    groupBy:
+      property: date
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - number
+      - favorite
+      - 筑基
+    sort:
+      - property: date
+        direction: ASC
